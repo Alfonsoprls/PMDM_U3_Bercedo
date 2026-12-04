@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">E2 Lista</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="pista_actual">%1$d/%2$d · %3$s</string>
+    <string name="tiempo_inicial">0:00 / 0:00</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="no_disponible">No disponible en estado %1$s</string>
+    <string name="error_pista">No se puede reproducir «%1$s» (archivo dañado o formato no admitido). Paso a la siguiente.</string>
+    <string name="todas_rotas">Ninguna pista se puede reproducir</string>
+    <string name="desc_disco">Disco que gira mientras suena la música</string>
+    <string name="desc_progreso">Progreso de la pista</string>
+</resources>

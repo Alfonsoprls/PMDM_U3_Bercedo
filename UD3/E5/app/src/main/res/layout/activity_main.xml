@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:background="#E5D3C2"
+            android:contentDescription="@string/desc_foto"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/txtInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp" />
+
+        <!-- Nivel 1 y 2: elegir y rotar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnElegir"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="@string/elegir" />
+
+            <Button
+                android:id="@+id/btnRotar"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="@string/rotar" />
+        </LinearLayout>
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swGris"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/gris" />
+
+        <!-- Nivel 2: brillo -100..100 (0..200) y contraste 0,5..2,0 (0..150) -->
+        <TextView
+            android:id="@+id/txtBrillo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/seekBrillo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_brillo"
+            android:max="200"
+            android:progress="100" />
+
+        <TextView
+            android:id="@+id/txtContraste"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/seekContraste"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_contraste"
+            android:max="150"
+            android:progress="50" />
+
+        <!-- Reto: calidad 5..100 (0..95) -->
+        <TextView
+            android:id="@+id/txtCalidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <SeekBar
+            android:id="@+id/seekCalidad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_calidad"
+            android:max="95"
+            android:progress="75" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnComparar"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="@string/comparar" />
+
+            <Button
+                android:id="@+id/btnGuardar"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="@string/guardar" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtResultados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+</ScrollView>

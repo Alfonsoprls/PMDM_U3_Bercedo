@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">E4 Notas de voz</string>
+    <string name="titulo">Grabadora de notas de voz</string>
+    <string name="cero">0:00</string>
+    <string name="grabar">Grabar</string>
+    <string name="parar">Parar</string>
+    <string name="escuchar">Escuchar la última nota</string>
+    <string name="detener_escucha">Detener</string>
+    <string name="listo">Pulsa Grabar para crear una nota de voz</string>
+    <string name="grabando">Grabando %1$s…</string>
+    <string name="guardada">Guardada: %1$s (%2$d KB)</string>
+    <string name="ultima">Última nota: %1$s (%2$d KB)</string>
+    <string name="reproduciendo">Escuchando %1$s…</string>
+    <string name="demasiado_corta">Grabación demasiado corta</string>
+    <string name="error_grabar">No se pudo empezar a grabar</string>
+    <string name="error_escuchar">No se pudo reproducir la nota</string>
+    <string name="sin_permiso">Sin permiso de micrófono no se puede grabar. Puedes seguir usando la app.</string>
+    <string name="sin_permiso_ajustes">Has denegado el micrófono para siempre. Actívalo en Ajustes › Apps › E4 Notas de voz › Permisos.</string>
+    <string name="dialogo_titulo">Necesito el micrófono</string>
+    <string name="dialogo_texto">La app usa el micrófono solo para grabar tus notas de voz mientras pulsas Grabar. Las notas se guardan en el teléfono y no se envían a ningún sitio.</string>
+    <string name="dialogo_ok">Entendido</string>
+    <string name="dialogo_cancelar">Ahora no</string>
+    <string name="desc_nivel">Nivel del micrófono</string>
+</resources>

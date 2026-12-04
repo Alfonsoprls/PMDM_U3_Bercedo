@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">E3 Vídeo</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="estado_idle">Sin preparar</string>
+    <string name="estado_cargando">Cargando…</string>
+    <string name="estado_listo">Listo</string>
+    <string name="estado_terminado">Terminado</string>
+    <string name="titulo_local">Vídeo local · res/raw (MP4 H.264 + AAC) con subtítulos</string>
+    <string name="titulo_red">Vídeo en red · Big Buck Bunny por HTTPS</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="error_sin_red">No hay conexión a Internet. Comprueba la red (¿modo avión?) y pulsa Reintentar.</string>
+    <string name="error_tiempo">La conexión tarda demasiado. Pulsa Reintentar.</string>
+    <string name="error_no_encontrado">No se encuentra el vídeo en el servidor.</string>
+    <string name="error_formato">El vídeo está dañado o su formato no es compatible.</string>
+    <string name="error_generico">No se pudo reproducir el vídeo (%1$s).</string>
+</resources>
